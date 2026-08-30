@@ -1,4 +1,4 @@
-const url = "https://filesharingapp.ganeshkandhan.me";
+const url = "https://filesharingapp.ganeshkandhan.tech";
 let menuicon = document.querySelector(".menuicon");
 let history = document.querySelector(".history");
 let closeicon = document.querySelector(".closeicon");
